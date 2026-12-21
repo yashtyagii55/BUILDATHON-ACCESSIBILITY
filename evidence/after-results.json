@@ -1,0 +1,1394 @@
+{
+  "file": "BUILDATHON-ACCESSIBILITY/index.html",
+  "browser": "Chromium 158.0.8127.107",
+  "static": {
+    "contrast": [
+      {
+        "el": "a.skip-link",
+        "text": "Skip to main content",
+        "ratio": 14.61,
+        "need": 4.5,
+        "pass": true,
+        "fg": "11,18,32",
+        "bg": "198,244,50"
+      },
+      {
+        "el": "span.brand-name",
+        "text": "Buildathon",
+        "ratio": 17.32,
+        "need": 3,
+        "pass": true,
+        "fg": "244,246,251",
+        "bg": "11,18,32"
+      },
+      {
+        "el": "span.brand-year",
+        "text": "2027",
+        "ratio": 14.61,
+        "need": 3,
+        "pass": true,
+        "fg": "198,244,50",
+        "bg": "11,18,32"
+      },
+      {
+        "el": "span.brand-label",
+        "text": "by CodeForge Collective",
+        "ratio": 8.82,
+        "need": 4.5,
+        "pass": true,
+        "fg": "175,178,186",
+        "bg": "11,18,32"
+      },
+      {
+        "el": "a.btn.btn-small",
+        "text": "Register",
+        "ratio": 14.61,
+        "need": 4.5,
+        "pass": true,
+        "fg": "11,18,32",
+        "bg": "198,244,50"
+      },
+      {
+        "el": "p.badge",
+        "text": "Two-day college hackathon",
+        "ratio": 14.61,
+        "need": 4.5,
+        "pass": true,
+        "fg": "198,244,50",
+        "bg": "11,18,32"
+      },
+      {
+        "el": "h1#hero-title",
+        "text": "Build something that matters in one week",
+        "ratio": 17.32,
+        "need": 3,
+        "pass": true,
+        "fg": "244,246,251",
+        "bg": "11,18,32"
+      },
+      {
+        "el": "p.hero-lead",
+        "text": "Buildathon 2027 brings students together",
+        "ratio": 11.22,
+        "need": 4.5,
+        "pass": true,
+        "fg": "197,200,207",
+        "bg": "11,18,32"
+      },
+      {
+        "el": "span.fact-label",
+        "text": "When",
+        "ratio": 13.04,
+        "need": 4.5,
+        "pass": true,
+        "fg": "198,244,50",
+        "bg": "22,30,43"
+      },
+      {
+        "el": "span.fact-value",
+        "text": "20–21 March 2027",
+        "ratio": 15.45,
+        "need": 4.5,
+        "pass": true,
+        "fg": "244,246,251",
+        "bg": "22,30,43"
+      },
+      {
+        "el": "span.fact-label",
+        "text": "Where",
+        "ratio": 13.04,
+        "need": 4.5,
+        "pass": true,
+        "fg": "198,244,50",
+        "bg": "22,30,43"
+      },
+      {
+        "el": "span.fact-value",
+        "text": "Northfield Institute of Technology, Pune",
+        "ratio": 15.45,
+        "need": 4.5,
+        "pass": true,
+        "fg": "244,246,251",
+        "bg": "22,30,43"
+      },
+      {
+        "el": "span.fact-label",
+        "text": "Who",
+        "ratio": 13.04,
+        "need": 4.5,
+        "pass": true,
+        "fg": "198,244,50",
+        "bg": "22,30,43"
+      },
+      {
+        "el": "span.fact-value",
+        "text": "Any college student, solo or in teams of",
+        "ratio": 15.45,
+        "need": 4.5,
+        "pass": true,
+        "fg": "244,246,251",
+        "bg": "22,30,43"
+      },
+      {
+        "el": "span.fact-label",
+        "text": "Prizes",
+        "ratio": 13.04,
+        "need": 4.5,
+        "pass": true,
+        "fg": "198,244,50",
+        "bg": "22,30,43"
+      },
+      {
+        "el": "span.fact-value",
+        "text": "₹1,00,000 for the winning team",
+        "ratio": 15.45,
+        "need": 4.5,
+        "pass": true,
+        "fg": "244,246,251",
+        "bg": "22,30,43"
+      },
+      {
+        "el": "a.btn",
+        "text": "Register Now",
+        "ratio": 14.61,
+        "need": 4.5,
+        "pass": true,
+        "fg": "11,18,32",
+        "bg": "198,244,50"
+      },
+      {
+        "el": "a.link-secondary",
+        "text": "View the schedule",
+        "ratio": 17.32,
+        "need": 4.5,
+        "pass": true,
+        "fg": "244,246,251",
+        "bg": "11,18,32"
+      },
+      {
+        "el": "span",
+        "text": "→",
+        "ratio": 17.32,
+        "need": 4.5,
+        "pass": true,
+        "fg": "244,246,251",
+        "bg": "11,18,32"
+      },
+      {
+        "el": "p.hero-deadline",
+        "text": "Registration closes on 7 March 2027.",
+        "ratio": 8.82,
+        "need": 4.5,
+        "pass": true,
+        "fg": "175,178,186",
+        "bg": "11,18,32"
+      },
+      {
+        "el": "h2#about-title",
+        "text": "What you’ll build",
+        "ratio": 17.32,
+        "need": 3,
+        "pass": true,
+        "fg": "11,18,32",
+        "bg": "244,246,251"
+      },
+      {
+        "el": "p.section-intro",
+        "text": "You will get a real problem statement, a",
+        "ratio": 8.14,
+        "need": 4.5,
+        "pass": true,
+        "fg": "69,74,87",
+        "bg": "244,246,251"
+      },
+      {
+        "el": "h3",
+        "text": "Innovative technology",
+        "ratio": 18.72,
+        "need": 3,
+        "pass": true,
+        "fg": "11,18,32",
+        "bg": "255,255,255"
+      },
+      {
+        "el": "p",
+        "text": "Use web, mobile, data or AI tools to cre",
+        "ratio": 10.27,
+        "need": 4.5,
+        "pass": true,
+        "fg": "60,65,77",
+        "bg": "255,255,255"
+      },
+      {
+        "el": "h3",
+        "text": "Real-world problems",
+        "ratio": 18.72,
+        "need": 3,
+        "pass": true,
+        "fg": "11,18,32",
+        "bg": "255,255,255"
+      },
+      {
+        "el": "p",
+        "text": "Tackle challenges in education, sustaina",
+        "ratio": 10.27,
+        "need": 4.5,
+        "pass": true,
+        "fg": "60,65,77",
+        "bg": "255,255,255"
+      },
+      {
+        "el": "h3",
+        "text": "Teamwork and prototypes",
+        "ratio": 18.72,
+        "need": 3,
+        "pass": true,
+        "fg": "11,18,32",
+        "bg": "255,255,255"
+      },
+      {
+        "el": "p",
+        "text": "Plan, divide the work and build together",
+        "ratio": 10.27,
+        "need": 4.5,
+        "pass": true,
+        "fg": "60,65,77",
+        "bg": "255,255,255"
+      },
+      {
+        "el": "h2#schedule-title",
+        "text": "Two-day schedule",
+        "ratio": 18.72,
+        "need": 3,
+        "pass": true,
+        "fg": "11,18,32",
+        "bg": "255,255,255"
+      },
+      {
+        "el": "p.section-intro",
+        "text": "All times are in Indian Standard Time.",
+        "ratio": 8.49,
+        "need": 4.5,
+        "pass": true,
+        "fg": "72,77,88",
+        "bg": "255,255,255"
+      },
+      {
+        "el": "h3",
+        "text": "Day 1 · Saturday, 20 March 2027",
+        "ratio": 18.72,
+        "need": 3,
+        "pass": true,
+        "fg": "11,18,32",
+        "bg": "255,255,255"
+      },
+      {
+        "el": "span.timeline-time",
+        "text": "08:30 AM",
+        "ratio": 18.72,
+        "need": 4.5,
+        "pass": true,
+        "fg": "11,18,32",
+        "bg": "255,255,255"
+      },
+      {
+        "el": "span.timeline-event",
+        "text": "Participant check-in and breakfast",
+        "ratio": 18.72,
+        "need": 4.5,
+        "pass": true,
+        "fg": "11,18,32",
+        "bg": "255,255,255"
+      },
+      {
+        "el": "span.timeline-time",
+        "text": "10:00 AM",
+        "ratio": 18.72,
+        "need": 4.5,
+        "pass": true,
+        "fg": "11,18,32",
+        "bg": "255,255,255"
+      },
+      {
+        "el": "span.timeline-event",
+        "text": "Opening ceremony",
+        "ratio": 18.72,
+        "need": 4.5,
+        "pass": true,
+        "fg": "11,18,32",
+        "bg": "255,255,255"
+      },
+      {
+        "el": "span.timeline-time",
+        "text": "11:00 AM",
+        "ratio": 18.72,
+        "need": 4.5,
+        "pass": true,
+        "fg": "11,18,32",
+        "bg": "255,255,255"
+      },
+      {
+        "el": "span.timeline-event",
+        "text": "Problem statements announced",
+        "ratio": 18.72,
+        "need": 4.5,
+        "pass": true,
+        "fg": "11,18,32",
+        "bg": "255,255,255"
+      },
+      {
+        "el": "span.timeline-time",
+        "text": "11:30 AM",
+        "ratio": 18.72,
+        "need": 4.5,
+        "pass": true,
+        "fg": "11,18,32",
+        "bg": "255,255,255"
+      },
+      {
+        "el": "span.timeline-event",
+        "text": "Hacking begins",
+        "ratio": 18.72,
+        "need": 4.5,
+        "pass": true,
+        "fg": "11,18,32",
+        "bg": "255,255,255"
+      },
+      {
+        "el": "span.timeline-time",
+        "text": "04:00 PM",
+        "ratio": 18.72,
+        "need": 4.5,
+        "pass": true,
+        "fg": "11,18,32",
+        "bg": "255,255,255"
+      },
+      {
+        "el": "span.timeline-event",
+        "text": "Mentorship sessions",
+        "ratio": 18.72,
+        "need": 4.5,
+        "pass": true,
+        "fg": "11,18,32",
+        "bg": "255,255,255"
+      },
+      {
+        "el": "h3",
+        "text": "Day 2 · Sunday, 21 March 2027",
+        "ratio": 18.72,
+        "need": 3,
+        "pass": true,
+        "fg": "11,18,32",
+        "bg": "255,255,255"
+      },
+      {
+        "el": "span.timeline-time",
+        "text": "09:00 AM",
+        "ratio": 18.72,
+        "need": 4.5,
+        "pass": true,
+        "fg": "11,18,32",
+        "bg": "255,255,255"
+      },
+      {
+        "el": "span.timeline-event",
+        "text": "Mentorship and final development sprint",
+        "ratio": 18.72,
+        "need": 4.5,
+        "pass": true,
+        "fg": "11,18,32",
+        "bg": "255,255,255"
+      },
+      {
+        "el": "span.timeline-time",
+        "text": "12:00 PM",
+        "ratio": 18.72,
+        "need": 4.5,
+        "pass": true,
+        "fg": "11,18,32",
+        "bg": "255,255,255"
+      },
+      {
+        "el": "span.timeline-event",
+        "text": "Project submission deadline",
+        "ratio": 18.72,
+        "need": 4.5,
+        "pass": true,
+        "fg": "11,18,32",
+        "bg": "255,255,255"
+      },
+      {
+        "el": "span.timeline-time",
+        "text": "01:30 PM",
+        "ratio": 18.72,
+        "need": 4.5,
+        "pass": true,
+        "fg": "11,18,32",
+        "bg": "255,255,255"
+      },
+      {
+        "el": "span.timeline-event",
+        "text": "Final presentations and judging",
+        "ratio": 18.72,
+        "need": 4.5,
+        "pass": true,
+        "fg": "11,18,32",
+        "bg": "255,255,255"
+      },
+      {
+        "el": "span.timeline-time",
+        "text": "05:00 PM",
+        "ratio": 18.72,
+        "need": 4.5,
+        "pass": true,
+        "fg": "11,18,32",
+        "bg": "255,255,255"
+      },
+      {
+        "el": "span.timeline-event",
+        "text": "Prize distribution and closing ceremony",
+        "ratio": 18.72,
+        "need": 4.5,
+        "pass": true,
+        "fg": "11,18,32",
+        "bg": "255,255,255"
+      },
+      {
+        "el": "h2#prizes-title",
+        "text": "Prizes",
+        "ratio": 17.32,
+        "need": 3,
+        "pass": true,
+        "fg": "11,18,32",
+        "bg": "244,246,251"
+      },
+      {
+        "el": "p.section-intro",
+        "text": "Total prize pool of ₹1,90,000, plus cert",
+        "ratio": 8.14,
+        "need": 4.5,
+        "pass": true,
+        "fg": "69,74,87",
+        "bg": "244,246,251"
+      },
+      {
+        "el": "h3.prize-rank",
+        "text": "First Prize",
+        "ratio": 14.61,
+        "need": 4.5,
+        "pass": true,
+        "fg": "198,244,50",
+        "bg": "11,18,32"
+      },
+      {
+        "el": "p.prize-amount",
+        "text": "₹1,00,000",
+        "ratio": 17.32,
+        "need": 3,
+        "pass": true,
+        "fg": "244,246,251",
+        "bg": "11,18,32"
+      },
+      {
+        "el": "p.prize-note",
+        "text": "Cash award, cloud credits, an internship",
+        "ratio": 11.22,
+        "need": 4.5,
+        "pass": true,
+        "fg": "197,200,207",
+        "bg": "11,18,32"
+      },
+      {
+        "el": "h3.prize-rank",
+        "text": "Second Prize",
+        "ratio": 18.72,
+        "need": 4.5,
+        "pass": true,
+        "fg": "11,18,32",
+        "bg": "255,255,255"
+      },
+      {
+        "el": "p.prize-amount",
+        "text": "₹60,000",
+        "ratio": 18.72,
+        "need": 3,
+        "pass": true,
+        "fg": "11,18,32",
+        "bg": "255,255,255"
+      },
+      {
+        "el": "p.prize-note",
+        "text": "Cash award, mentorship credits and certi",
+        "ratio": 8.49,
+        "need": 4.5,
+        "pass": true,
+        "fg": "72,77,88",
+        "bg": "255,255,255"
+      },
+      {
+        "el": "h3.prize-rank",
+        "text": "Third Prize",
+        "ratio": 18.72,
+        "need": 4.5,
+        "pass": true,
+        "fg": "11,18,32",
+        "bg": "255,255,255"
+      },
+      {
+        "el": "p.prize-amount",
+        "text": "₹30,000",
+        "ratio": 18.72,
+        "need": 3,
+        "pass": true,
+        "fg": "11,18,32",
+        "bg": "255,255,255"
+      },
+      {
+        "el": "p.prize-note",
+        "text": "Cash award, developer tool subscriptions",
+        "ratio": 8.49,
+        "need": 4.5,
+        "pass": true,
+        "fg": "72,77,88",
+        "bg": "255,255,255"
+      },
+      {
+        "el": "h2#eligibility-title",
+        "text": "Who can enter",
+        "ratio": 18.72,
+        "need": 3,
+        "pass": true,
+        "fg": "11,18,32",
+        "bg": "255,255,255"
+      },
+      {
+        "el": "li",
+        "text": "Open to students currently enrolled in a",
+        "ratio": 18.72,
+        "need": 4.5,
+        "pass": true,
+        "fg": "11,18,32",
+        "bg": "255,255,255"
+      },
+      {
+        "el": "li",
+        "text": "Beginners and experienced developers are",
+        "ratio": 18.72,
+        "need": 4.5,
+        "pass": true,
+        "fg": "11,18,32",
+        "bg": "255,255,255"
+      },
+      {
+        "el": "li",
+        "text": "Participate solo or in a team of 2 to 4 ",
+        "ratio": 18.72,
+        "need": 4.5,
+        "pass": true,
+        "fg": "11,18,32",
+        "bg": "255,255,255"
+      },
+      {
+        "el": "li",
+        "text": "Bring a valid college ID and your own la",
+        "ratio": 18.72,
+        "need": 4.5,
+        "pass": true,
+        "fg": "11,18,32",
+        "bg": "255,255,255"
+      },
+      {
+        "el": "li",
+        "text": "All work must be started during the even",
+        "ratio": 18.72,
+        "need": 4.5,
+        "pass": true,
+        "fg": "11,18,32",
+        "bg": "255,255,255"
+      },
+      {
+        "el": "p.deadline-label",
+        "text": "Registration deadline",
+        "ratio": 14.61,
+        "need": 4.5,
+        "pass": true,
+        "fg": "198,244,50",
+        "bg": "11,18,32"
+      },
+      {
+        "el": "p.deadline-date",
+        "text": "7 March 2027",
+        "ratio": 17.32,
+        "need": 3,
+        "pass": true,
+        "fg": "244,246,251",
+        "bg": "11,18,32"
+      },
+      {
+        "el": "p.deadline-note",
+        "text": "Registration opens on 4 January 2027.",
+        "ratio": 9.93,
+        "need": 4.5,
+        "pass": true,
+        "fg": "186,189,196",
+        "bg": "11,18,32"
+      },
+      {
+        "el": "h2#sponsors-title",
+        "text": "Our sponsors",
+        "ratio": 17.32,
+        "need": 3,
+        "pass": true,
+        "fg": "11,18,32",
+        "bg": "244,246,251"
+      },
+      {
+        "el": "p.section-intro",
+        "text": "Buildathon 2027 is made possible by thes",
+        "ratio": 8.14,
+        "need": 4.5,
+        "pass": true,
+        "fg": "69,74,87",
+        "bg": "244,246,251"
+      },
+      {
+        "el": "span.sponsor-mark",
+        "text": "N",
+        "ratio": 14.61,
+        "need": 3,
+        "pass": true,
+        "fg": "198,244,50",
+        "bg": "11,18,32"
+      },
+      {
+        "el": "h3",
+        "text": "Nimbus Labs",
+        "ratio": 18.72,
+        "need": 3,
+        "pass": true,
+        "fg": "11,18,32",
+        "bg": "255,255,255"
+      },
+      {
+        "el": "p",
+        "text": "Cloud infrastructure",
+        "ratio": 7.02,
+        "need": 4.5,
+        "pass": true,
+        "fg": "84,89,98",
+        "bg": "255,255,255"
+      },
+      {
+        "el": "span.sponsor-mark",
+        "text": "Q",
+        "ratio": 14.61,
+        "need": 3,
+        "pass": true,
+        "fg": "198,244,50",
+        "bg": "11,18,32"
+      },
+      {
+        "el": "h3",
+        "text": "Quanta Stack",
+        "ratio": 18.72,
+        "need": 3,
+        "pass": true,
+        "fg": "11,18,32",
+        "bg": "255,255,255"
+      },
+      {
+        "el": "p",
+        "text": "Developer tools",
+        "ratio": 7.02,
+        "need": 4.5,
+        "pass": true,
+        "fg": "84,89,98",
+        "bg": "255,255,255"
+      },
+      {
+        "el": "span.sponsor-mark",
+        "text": "P",
+        "ratio": 14.61,
+        "need": 3,
+        "pass": true,
+        "fg": "198,244,50",
+        "bg": "11,18,32"
+      },
+      {
+        "el": "h3",
+        "text": "Pixelforge",
+        "ratio": 18.72,
+        "need": 3,
+        "pass": true,
+        "fg": "11,18,32",
+        "bg": "255,255,255"
+      },
+      {
+        "el": "p",
+        "text": "Design software",
+        "ratio": 7.02,
+        "need": 4.5,
+        "pass": true,
+        "fg": "84,89,98",
+        "bg": "255,255,255"
+      },
+      {
+        "el": "span.sponsor-mark",
+        "text": "L",
+        "ratio": 14.61,
+        "need": 3,
+        "pass": true,
+        "fg": "198,244,50",
+        "bg": "11,18,32"
+      },
+      {
+        "el": "h3",
+        "text": "Lattice Pay",
+        "ratio": 18.72,
+        "need": 3,
+        "pass": true,
+        "fg": "11,18,32",
+        "bg": "255,255,255"
+      },
+      {
+        "el": "p",
+        "text": "Fintech APIs",
+        "ratio": 7.02,
+        "need": 4.5,
+        "pass": true,
+        "fg": "84,89,98",
+        "bg": "255,255,255"
+      },
+      {
+        "el": "span.sponsor-mark",
+        "text": "O",
+        "ratio": 14.61,
+        "need": 3,
+        "pass": true,
+        "fg": "198,244,50",
+        "bg": "11,18,32"
+      },
+      {
+        "el": "h3",
+        "text": "Orbit Data",
+        "ratio": 18.72,
+        "need": 3,
+        "pass": true,
+        "fg": "11,18,32",
+        "bg": "255,255,255"
+      },
+      {
+        "el": "p",
+        "text": "Analytics platform",
+        "ratio": 7.02,
+        "need": 4.5,
+        "pass": true,
+        "fg": "84,89,98",
+        "bg": "255,255,255"
+      },
+      {
+        "el": "h2#registration-title",
+        "text": "Your idea deserves a team and a stage.",
+        "ratio": 17.32,
+        "need": 3,
+        "pass": true,
+        "fg": "244,246,251",
+        "bg": "11,18,32"
+      },
+      {
+        "el": "p",
+        "text": "Secure your place at Buildathon 2027 bef",
+        "ratio": 11.22,
+        "need": 4.5,
+        "pass": true,
+        "fg": "197,200,207",
+        "bg": "11,18,32"
+      },
+      {
+        "el": "a.btn",
+        "text": "Register Now",
+        "ratio": 14.61,
+        "need": 4.5,
+        "pass": true,
+        "fg": "11,18,32",
+        "bg": "198,244,50"
+      },
+      {
+        "el": "p.footer-title",
+        "text": "Buildathon 2027",
+        "ratio": 17.32,
+        "need": 3,
+        "pass": true,
+        "fg": "244,246,251",
+        "bg": "11,18,32"
+      },
+      {
+        "el": "p",
+        "text": "Organised by CodeForge Collective, the c",
+        "ratio": 9.93,
+        "need": 4.5,
+        "pass": true,
+        "fg": "186,189,196",
+        "bg": "11,18,32"
+      },
+      {
+        "el": "a",
+        "text": "hello@codeforgeclub.in",
+        "ratio": 17.32,
+        "need": 4.5,
+        "pass": true,
+        "fg": "244,246,251",
+        "bg": "11,18,32"
+      },
+      {
+        "el": "a",
+        "text": "Instagram",
+        "ratio": 17.32,
+        "need": 4.5,
+        "pass": true,
+        "fg": "244,246,251",
+        "bg": "11,18,32"
+      },
+      {
+        "el": "span.visually-hidden",
+        "text": "(opens in a new tab)",
+        "ratio": 17.32,
+        "need": 4.5,
+        "pass": true,
+        "fg": "244,246,251",
+        "bg": "11,18,32"
+      },
+      {
+        "el": "a",
+        "text": "LinkedIn",
+        "ratio": 17.32,
+        "need": 4.5,
+        "pass": true,
+        "fg": "244,246,251",
+        "bg": "11,18,32"
+      },
+      {
+        "el": "span.visually-hidden",
+        "text": "(opens in a new tab)",
+        "ratio": 17.32,
+        "need": 4.5,
+        "pass": true,
+        "fg": "244,246,251",
+        "bg": "11,18,32"
+      },
+      {
+        "el": "a",
+        "text": "GitHub",
+        "ratio": 17.32,
+        "need": 4.5,
+        "pass": true,
+        "fg": "244,246,251",
+        "bg": "11,18,32"
+      },
+      {
+        "el": "span.visually-hidden",
+        "text": "(opens in a new tab)",
+        "ratio": 17.32,
+        "need": 4.5,
+        "pass": true,
+        "fg": "244,246,251",
+        "bg": "11,18,32"
+      },
+      {
+        "el": "p.copyright",
+        "text": "© 2027 CodeForge Collective, Northfield ",
+        "ratio": 7.71,
+        "need": 4.5,
+        "pass": true,
+        "fg": "163,166,174",
+        "bg": "11,18,32"
+      }
+    ],
+    "dom": {
+      "pseudoContent": [
+        {
+          "el": "li",
+          "pseudo": "::before",
+          "content": "\"✓\" / \"\""
+        },
+        {
+          "el": "li",
+          "pseudo": "::before",
+          "content": "\"✓\" / \"\""
+        },
+        {
+          "el": "li",
+          "pseudo": "::before",
+          "content": "\"✓\" / \"\""
+        },
+        {
+          "el": "li",
+          "pseudo": "::before",
+          "content": "\"✓\" / \"\""
+        },
+        {
+          "el": "li",
+          "pseudo": "::before",
+          "content": "\"✓\" / \"\""
+        }
+      ],
+      "lang": "en",
+      "title": "Buildathon 2027 | A Two-Day College Hackathon in Pune",
+      "viewport": "width=device-width, initial-scale=1.0",
+      "h1": [
+        "Build something that matters in one weekend."
+      ],
+      "headings": [
+        "H1: Build something that matters in one weekend.",
+        "H2: What you’ll build",
+        "H3: Innovative technology",
+        "H3: Real-world problems",
+        "H3: Teamwork and prototypes",
+        "H2: Two-day schedule",
+        "H3: Day 1 · Saturday, 20 March 2027",
+        "H3: Day 2 · Sunday, 21 March 2027",
+        "H2: Prizes",
+        "H3: First Prize",
+        "H3: Second Prize",
+        "H3: Third Prize",
+        "H2: Who can enter",
+        "H2: Our sponsors",
+        "H3: Nimbus Labs",
+        "H3: Quanta Stack",
+        "H3: Pixelforge",
+        "H3: Lattice Pay",
+        "H3: Orbit Data",
+        "H2: Your idea deserves a team and a stage."
+      ],
+      "landmarks": [
+        {
+          "tag": "header",
+          "label": null
+        },
+        {
+          "tag": "nav",
+          "label": "Primary"
+        },
+        {
+          "tag": "main",
+          "label": null
+        },
+        {
+          "tag": "section",
+          "label": "Build something that matters in one weekend."
+        },
+        {
+          "tag": "section",
+          "label": "What you’ll build"
+        },
+        {
+          "tag": "section",
+          "label": "Two-day schedule"
+        },
+        {
+          "tag": "section",
+          "label": "Prizes"
+        },
+        {
+          "tag": "section",
+          "label": "Who can enter"
+        },
+        {
+          "tag": "aside",
+          "label": "Registration deadline"
+        },
+        {
+          "tag": "section",
+          "label": "Our sponsors"
+        },
+        {
+          "tag": "section",
+          "label": "Your idea deserves a team and a stage."
+        },
+        {
+          "tag": "footer",
+          "label": null
+        }
+      ],
+      "unnamedSections": 0,
+      "images": [],
+      "svgCount": 0,
+      "formControls": 0,
+      "clickableNonSemantic": [],
+      "buttons": 0,
+      "skipLink": true,
+      "targetBlank": [
+        {
+          "text": "Instagram (opens in a new tab)",
+          "rel": "noopener",
+          "warnsNewTab": true
+        },
+        {
+          "text": "LinkedIn (opens in a new tab)",
+          "rel": "noopener",
+          "warnsNewTab": true
+        },
+        {
+          "text": "GitHub (opens in a new tab)",
+          "rel": "noopener",
+          "warnsNewTab": true
+        }
+      ],
+      "ulWithListStyleNone": [
+        {
+          "el": "ul.hero-facts",
+          "listStyle": "none",
+          "hasRoleList": true
+        },
+        {
+          "el": "ul.timeline",
+          "listStyle": "none",
+          "hasRoleList": true
+        },
+        {
+          "el": "ul.timeline",
+          "listStyle": "none",
+          "hasRoleList": true
+        },
+        {
+          "el": "ul.check-list",
+          "listStyle": "none",
+          "hasRoleList": true
+        },
+        {
+          "el": "ul.sponsor-row",
+          "listStyle": "none",
+          "hasRoleList": true
+        },
+        {
+          "el": "ul.social-list",
+          "listStyle": "none",
+          "hasRoleList": true
+        }
+      ],
+      "linksToSelfSection": [
+        {
+          "text": "Register Now",
+          "href": "#registration",
+          "insideTarget": true
+        }
+      ],
+      "ariaLabelMismatch": [
+        {
+          "label": "Buildathon 2027 by CodeForge Collective, home",
+          "visible": "Buildathon 2027 by CodeForge Collective",
+          "contains": true
+        }
+      ],
+      "paragraphsStyledAsHeadings": [
+        "deadline-label: Registration deadline",
+        "footer-title: Buildathon 2027"
+      ],
+      "reducedMotionRule": false
+    }
+  },
+  "a11yTree": "- link \"Skip to main content\":\n  - /url: \"#top\"\n- banner:\n  - link \"Buildathon 2027 by CodeForge Collective, home\":\n    - /url: \"#top\"\n    - text: Buildathon 2027 by CodeForge Collective\n  - navigation \"Primary\":\n    - link \"Register\":\n      - /url: \"#registration\"\n- main:\n  - region \"Build something that matters in one weekend.\":\n    - paragraph: Two-day college hackathon\n    - heading \"Build something that matters in one weekend.\" [level=1]\n    - paragraph: Buildathon 2027 brings students together to turn bold ideas into working prototypes, with mentors, prizes and a panel of industry judges.\n    - list:\n      - listitem: When 20–21 March 2027\n      - listitem: Where Northfield Institute of Technology, Pune\n      - listitem: Who Any college student, solo or in teams of 2–4\n      - listitem: Prizes ₹1,00,000 for the winning team\n    - link \"Register Now\":\n      - /url: \"#registration\"\n    - link \"View the schedule\":\n      - /url: \"#schedule\"\n    - paragraph: Registration closes on 7 March 2027.\n  - region \"What you’ll build\":\n    - heading \"What you’ll build\" [level=2]\n    - paragraph: You will get a real problem statement, a team and a weekend. What you ship is up to you.\n    - article:\n      - heading \"Innovative technology\" [level=3]\n      - paragraph: Use web, mobile, data or AI tools to create a solution that feels new, useful and ready to demo.\n    - article:\n      - heading \"Real-world problems\" [level=3]\n      - paragraph: Tackle challenges in education, sustainability, health and local communities, announced on Day 1.\n    - article:\n      - heading \"Teamwork and prototypes\" [level=3]\n      - paragraph: Plan, divide the work and build together, then present a working prototype to the judges.\n  - region \"Two-day schedule\":\n    - heading \"Two-day schedule\" [level=2]\n    - paragraph: All times are in Indian Standard Time.\n    - heading \"Day 1 · Saturday, 20 March 2027\" [level=3]\n    - list:\n      - listitem: 08:30 AM Participant check-in and breakfast\n      - listitem: 10:00 AM Opening ceremony\n      - listitem: 11:00 AM Problem statements announced\n      - listitem: 11:30 AM Hacking begins\n      - listitem: 04:00 PM Mentorship sessions\n    - heading \"Day 2 · Sunday, 21 March 2027\" [level=3]\n    - list:\n      - listitem: 09:00 AM Mentorship and final development sprint\n      - listitem: 12:00 PM Project submission deadline\n      - listitem: 01:30 PM Final presentations and judging\n      - listitem: 05:00 PM Prize distribution and closing ceremony\n  - region \"Prizes\":\n    - heading \"Prizes\" [level=2]\n    - paragraph: Total prize pool of ₹1,90,000, plus certificates for every participant.\n    - article:\n      - heading \"First Prize\" [level=3]\n      - paragraph: ₹1,00,000\n      - paragraph: Cash award, cloud credits, an internship interview with our sponsors and trophies for the team.\n    - article:\n      - heading \"Second Prize\" [level=3]\n      - paragraph: ₹60,000\n      - paragraph: Cash award, mentorship credits and certificates for the team.\n    - article:\n      - heading \"Third Prize\" [level=3]\n      - paragraph: ₹30,000\n      - paragraph: Cash award, developer tool subscriptions and certificates for the team.\n  - region \"Who can enter\":\n    - heading \"Who can enter\" [level=2]\n    - list:\n      - listitem: Open to students currently enrolled in any college or university.\n      - listitem: Beginners and experienced developers are equally welcome.\n      - listitem: Participate solo or in a team of 2 to 4 members.\n      - listitem: Bring a valid college ID and your own laptop.\n      - listitem: All work must be started during the event.\n    - complementary \"Registration deadline\":\n      - paragraph: Registration deadline\n      - paragraph: 7 March 2027\n      - paragraph: Registration opens on 4 January 2027.\n  - region \"Our sponsors\":\n    - heading \"Our sponsors\" [level=2]\n    - paragraph: Buildathon 2027 is made possible by these partners.\n    - list:\n      - listitem:\n        - heading \"Nimbus Labs\" [level=3]\n        - paragraph: Cloud infrastructure\n      - listitem:\n        - heading \"Quanta Stack\" [level=3]\n        - paragraph: Developer tools\n      - listitem:\n        - heading \"Pixelforge\" [level=3]\n        - paragraph: Design software\n      - listitem:\n        - heading \"Lattice Pay\" [level=3]\n        - paragraph: Fintech APIs\n      - listitem:\n        - heading \"Orbit Data\" [level=3]\n        - paragraph: Analytics platform\n  - region \"Your idea deserves a team and a stage.\":\n    - heading \"Your idea deserves a team and a stage.\" [level=2]\n    - paragraph: Secure your place at Buildathon 2027 before registration closes on 7 March 2027.\n    - link \"Register Now\":\n      - /url: \"#registration\"\n- contentinfo:\n  - paragraph: Buildathon 2027\n  - paragraph: Organised by CodeForge Collective, the coding club of Northfield Institute of Technology, Pune.\n  - paragraph:\n    - link \"hello@codeforgeclub.in\":\n      - /url: mailto:hello@codeforgeclub.in\n  - list:\n    - listitem:\n      - link \"Instagram (opens in a new tab)\":\n        - /url: https://www.instagram.com/\n    - listitem:\n      - link \"LinkedIn (opens in a new tab)\":\n        - /url: https://www.linkedin.com/\n    - listitem:\n      - link \"GitHub (opens in a new tab)\":\n        - /url: https://github.com/\n  - paragraph: © 2027 CodeForge Collective, Northfield Institute of Technology. All rights reserved.",
+  "keyboard": [
+    {
+      "tag": "a",
+      "name": "Skip to main content",
+      "href": "#top",
+      "outlineStyle": "solid",
+      "outlineWidth": "3px",
+      "outlineColor": "rgb(11, 18, 32)",
+      "outlineOffset": "2px",
+      "matchesFocusVisible": true,
+      "w": 200,
+      "h": 50,
+      "coveredByStickyHeader": true,
+      "rect": {
+        "x": 8,
+        "y": 8,
+        "w": 199.5,
+        "h": 49.59375
+      },
+      "focusIndicatorPresent": true,
+      "shot": "/home/claude/scratch-after/stop-01.png",
+      "focusContrast": 17.32
+    },
+    {
+      "tag": "a",
+      "name": "Buildathon 2027 by CodeForge Collective, home",
+      "href": "#top",
+      "outlineStyle": "solid",
+      "outlineWidth": "3px",
+      "outlineColor": "rgb(198, 244, 50)",
+      "outlineOffset": "3px",
+      "matchesFocusVisible": true,
+      "w": 169,
+      "h": 40,
+      "coveredByStickyHeader": false,
+      "rect": {
+        "x": 184,
+        "y": 15.84375,
+        "w": 169.34375,
+        "h": 40.296875
+      },
+      "focusIndicatorPresent": true,
+      "shot": "/home/claude/scratch-after/stop-02.png",
+      "focusContrast": 14.61
+    },
+    {
+      "tag": "a",
+      "name": "Register",
+      "href": "#registration",
+      "outlineStyle": "solid",
+      "outlineWidth": "3px",
+      "outlineColor": "rgb(198, 244, 50)",
+      "outlineOffset": "3px",
+      "matchesFocusVisible": true,
+      "w": 110,
+      "h": 48,
+      "coveredByStickyHeader": false,
+      "rect": {
+        "x": 1146.296875,
+        "y": 10.691413879394531,
+        "w": 109.703125,
+        "h": 48.3125
+      },
+      "focusIndicatorPresent": true,
+      "shot": "/home/claude/scratch-after/stop-03.png",
+      "focusContrast": 14.61
+    },
+    {
+      "tag": "a",
+      "name": "Register Now",
+      "href": "#registration",
+      "outlineStyle": "solid",
+      "outlineWidth": "3px",
+      "outlineColor": "rgb(198, 244, 50)",
+      "outlineOffset": "3px",
+      "matchesFocusVisible": true,
+      "w": 185,
+      "h": 63,
+      "coveredByStickyHeader": false,
+      "rect": {
+        "x": 184,
+        "y": 657.87890625,
+        "w": 185.28125,
+        "h": 62.875
+      },
+      "focusIndicatorPresent": true,
+      "shot": "/home/claude/scratch-after/stop-04.png",
+      "focusContrast": 14.61
+    },
+    {
+      "tag": "a",
+      "name": "View the schedule →",
+      "href": "#schedule",
+      "outlineStyle": "solid",
+      "outlineWidth": "3px",
+      "outlineColor": "rgb(198, 244, 50)",
+      "outlineOffset": "3px",
+      "matchesFocusVisible": true,
+      "w": 162,
+      "h": 30,
+      "coveredByStickyHeader": false,
+      "rect": {
+        "x": 393.28125,
+        "y": 675.671875,
+        "w": 161.578125,
+        "h": 29.59375
+      },
+      "focusIndicatorPresent": true,
+      "shot": "/home/claude/scratch-after/stop-05.png",
+      "focusContrast": 14.61
+    },
+    {
+      "tag": "a",
+      "name": "Register Now",
+      "href": "#registration",
+      "outlineStyle": "solid",
+      "outlineWidth": "3px",
+      "outlineColor": "rgb(198, 244, 50)",
+      "outlineOffset": "3px",
+      "matchesFocusVisible": true,
+      "w": 185,
+      "h": 63,
+      "coveredByStickyHeader": false,
+      "rect": {
+        "x": 627.359375,
+        "y": 3811.33154296875,
+        "w": 185.28125,
+        "h": 62.875
+      },
+      "focusIndicatorPresent": true,
+      "shot": "/home/claude/scratch-after/stop-06.png",
+      "focusContrast": 14.61
+    },
+    {
+      "tag": "a",
+      "name": "hello@codeforgeclub.in",
+      "href": "mailto:hello@codeforgeclub.in",
+      "outlineStyle": "solid",
+      "outlineWidth": "3px",
+      "outlineColor": "rgb(198, 244, 50)",
+      "outlineOffset": "3px",
+      "matchesFocusVisible": true,
+      "w": 180,
+      "h": 20,
+      "coveredByStickyHeader": false,
+      "rect": {
+        "x": 1024.796875,
+        "y": 703.359375,
+        "w": 179.609375,
+        "h": 20
+      },
+      "focusIndicatorPresent": true,
+      "shot": "/home/claude/scratch-after/stop-07.png",
+      "focusContrast": 14.61
+    },
+    {
+      "tag": "a",
+      "name": "Instagram (opens in a new tab)",
+      "href": "https://www.instagram.com/",
+      "outlineStyle": "solid",
+      "outlineWidth": "3px",
+      "outlineColor": "rgb(198, 244, 50)",
+      "outlineOffset": "3px",
+      "matchesFocusVisible": true,
+      "w": 75,
+      "h": 20,
+      "coveredByStickyHeader": false,
+      "rect": {
+        "x": 1024.796875,
+        "y": 739.953125,
+        "w": 75.328125,
+        "h": 20
+      },
+      "focusIndicatorPresent": true,
+      "shot": "/home/claude/scratch-after/stop-08.png",
+      "focusContrast": 14.61
+    },
+    {
+      "tag": "a",
+      "name": "LinkedIn (opens in a new tab)",
+      "href": "https://www.linkedin.com/",
+      "outlineStyle": "solid",
+      "outlineWidth": "3px",
+      "outlineColor": "rgb(198, 244, 50)",
+      "outlineOffset": "3px",
+      "matchesFocusVisible": true,
+      "w": 64,
+      "h": 20,
+      "coveredByStickyHeader": false,
+      "rect": {
+        "x": 1120.125,
+        "y": 739.953125,
+        "w": 63.671875,
+        "h": 20
+      },
+      "focusIndicatorPresent": true,
+      "shot": "/home/claude/scratch-after/stop-09.png",
+      "focusContrast": 14.61
+    },
+    {
+      "tag": "a",
+      "name": "GitHub (opens in a new tab)",
+      "href": "https://github.com/",
+      "outlineStyle": "solid",
+      "outlineWidth": "3px",
+      "outlineColor": "rgb(198, 244, 50)",
+      "outlineOffset": "3px",
+      "matchesFocusVisible": true,
+      "w": 52,
+      "h": 20,
+      "coveredByStickyHeader": false,
+      "rect": {
+        "x": 1203.796875,
+        "y": 739.953125,
+        "w": 52.203125,
+        "h": 20
+      },
+      "focusIndicatorPresent": true,
+      "shot": "/home/claude/scratch-after/stop-10.png",
+      "focusContrast": 14.61
+    },
+    {
+      "note": "focus left document (browser chrome / body)"
+    }
+  ],
+  "reflow": {
+    "320": {
+      "docScrollWidth": 320,
+      "innerWidth": 320,
+      "overflowingEls": []
+    },
+    "360": {
+      "docScrollWidth": 360,
+      "innerWidth": 360,
+      "overflowingEls": []
+    },
+    "768": {
+      "docScrollWidth": 768,
+      "innerWidth": 768,
+      "overflowingEls": []
+    },
+    "1440": {
+      "docScrollWidth": 1440,
+      "innerWidth": 1440,
+      "overflowingEls": []
+    }
+  },
+  "textSpacing": {
+    "docScrollWidth": 1440,
+    "innerWidth": 1440
+  },
+  "targetSizes": [
+    {
+      "text": "Skip to main content",
+      "w": 246,
+      "h": 48
+    },
+    {
+      "text": "Buildathon 2027 by CodeForge C",
+      "w": 218,
+      "h": 50
+    },
+    {
+      "text": "Register",
+      "w": 124,
+      "h": 47
+    },
+    {
+      "text": "Register Now",
+      "w": 212,
+      "h": 61
+    },
+    {
+      "text": "View the schedule →",
+      "w": 206,
+      "h": 28
+    },
+    {
+      "text": "Register Now",
+      "w": 212,
+      "h": 61
+    },
+    {
+      "text": "hello@codeforgeclub.in",
+      "w": 222,
+      "h": 20
+    },
+    {
+      "text": "Instagram (opens in a new tab)",
+      "w": 93,
+      "h": 20
+    },
+    {
+      "text": "LinkedIn (opens in a new tab)",
+      "w": 79,
+      "h": 20
+    },
+    {
+      "text": "GitHub (opens in a new tab)",
+      "w": 64,
+      "h": 20
+    }
+  ]
+}
